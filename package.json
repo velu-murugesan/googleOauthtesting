@@ -1,0 +1,27 @@
+{
+  "name": "googleoauthtesting",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ci": "CI=true npx playwright test",
+    "session:generate": "GENERATE_SESSION=true npx playwright test --headed --workers=1",
+    "session:generate:force": "rm -f auth-session.json && GENERATE_SESSION=true npx playwright test --headed --workers=1",
+    "session:info": "node -e \"const fs=require('fs');if(fs.existsSync('./auth-session.json')){const d=JSON.parse(fs.readFileSync('./auth-session.json','utf-8'));console.log('Session Info:');console.log('  Cookies:',d.cookies.length);console.log('  Origins:',d.origins.length);console.log('  Size:',(fs.statSync('./auth-session.json').size/1024).toFixed(2),'KB');}else{console.log('No session found');}\"",
+    "test:report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}

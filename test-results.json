@@ -1,0 +1,460 @@
+{
+  "config": {
+    "configFile": "/home/aximsoft/Desktop/googleOauthTesting/playwright.config.ts",
+    "rootDir": "/home/aximsoft/Desktop/googleOauthTesting/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "/home/aximsoft/Desktop/googleOauthTesting/global-setup.ts",
+    "globalTeardown": "/home/aximsoft/Desktop/googleOauthTesting/global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/aximsoft/Desktop/googleOauthTesting/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/aximsoft/Desktop/googleOauthTesting/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.60.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "auth-task.spec.ts",
+      "file": "auth-task.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Session Generation",
+          "file": "auth-task.spec.ts",
+          "line": 24,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Generate authenticated session with manual 2FA",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 23929,
+                      "error": {
+                        "message": "TimeoutError: page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[name=\"Passwd\"]') to be visible\u001b[22m\n",
+                        "stack": "TimeoutError: page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[name=\"Passwd\"]') to be visible\u001b[22m\n\n    at /home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts:68:17",
+                        "location": {
+                          "file": "/home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts",
+                          "column": 17,
+                          "line": 68
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 66 |\u001b[39m     \n \u001b[90m 67 |\u001b[39m     \u001b[90m// Wait for password field and enter password - From Java: By.name(\"Passwd\")\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 68 |\u001b[39m     \u001b[36mawait\u001b[39m popup\u001b[33m.\u001b[39mwaitForSelector(\u001b[32m'input[name=\"Passwd\"]'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 69 |\u001b[39m     \u001b[36mawait\u001b[39m popup\u001b[33m.\u001b[39mfill(\u001b[32m'input[name=\"Passwd\"]'\u001b[39m\u001b[33m,\u001b[39m \u001b[33mCONFIG\u001b[39m\u001b[33m.\u001b[39mpassword)\u001b[33m;\u001b[39m\n \u001b[90m 70 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m'✅ Entered password'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 71 |\u001b[39m     \u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts",
+                            "column": 17,
+                            "line": 68
+                          },
+                          "message": "TimeoutError: page.waitForSelector: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[name=\"Passwd\"]') to be visible\u001b[22m\n\n\n\u001b[0m \u001b[90m 66 |\u001b[39m     \n \u001b[90m 67 |\u001b[39m     \u001b[90m// Wait for password field and enter password - From Java: By.name(\"Passwd\")\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 68 |\u001b[39m     \u001b[36mawait\u001b[39m popup\u001b[33m.\u001b[39mwaitForSelector(\u001b[32m'input[name=\"Passwd\"]'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 69 |\u001b[39m     \u001b[36mawait\u001b[39m popup\u001b[33m.\u001b[39mfill(\u001b[32m'input[name=\"Passwd\"]'\u001b[39m\u001b[33m,\u001b[39m \u001b[33mCONFIG\u001b[39m\u001b[33m.\u001b[39mpassword)\u001b[33m;\u001b[39m\n \u001b[90m 70 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m'✅ Entered password'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 71 |\u001b[39m     \u001b[0m\n\u001b[2m    at /home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts:68:17\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n🔐 Starting session generation...\n"
+                        },
+                        {
+                          "text": "📍 Navigated to: https://consumer-stg4.xtime.com/scheduling/?webKey=x5cp8enhalacartexx1\n"
+                        },
+                        {
+                          "text": "📝 Clicking Sign in with Google button...\n"
+                        },
+                        {
+                          "text": "✅ Clicked Sign in with Google\n"
+                        },
+                        {
+                          "text": "Switched to Google login window\n"
+                        },
+                        {
+                          "text": "✅ Entered email\n"
+                        },
+                        {
+                          "text": "✅ Clicked Next after email\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-09T06:57:27.144Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/aximsoft/Desktop/googleOauthTesting/test-results/auth-task-Session-Generati-f8414-ted-session-with-manual-2FA-chromium/test-failed-2.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/aximsoft/Desktop/googleOauthTesting/test-results/auth-task-Session-Generati-f8414-ted-session-with-manual-2FA-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/aximsoft/Desktop/googleOauthTesting/test-results/auth-task-Session-Generati-f8414-ted-session-with-manual-2FA-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts",
+                        "column": 17,
+                        "line": 68
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "835f0f0f5a5b35de74fd-afc2d1fa36560d302b7b",
+              "file": "auth-task.spec.ts",
+              "line": 25,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Automated Tasks",
+          "file": "auth-task.spec.ts",
+          "line": 181,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Task 1: Access dashboard",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 1416,
+                      "error": {
+                        "message": "Error: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://consumer-stg4.xtime.com/\nCall log:\n\u001b[2m  - navigating to \"https://consumer-stg4.xtime.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "Error: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://consumer-stg4.xtime.com/\nCall log:\n\u001b[2m  - navigating to \"https://consumer-stg4.xtime.com/\", waiting until \"load\"\u001b[22m\n\n    at /home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts:204:16",
+                        "location": {
+                          "file": "/home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts",
+                          "column": 16,
+                          "line": 204
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 202 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m'\\n📋 Executing Task 1: Access dashboard'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 203 |\u001b[39m     \n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 204 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 205 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mCONFIG\u001b[39m\u001b[33m.\u001b[39mbaseURL)\u001b[33m;\u001b[39m\n \u001b[90m 206 |\u001b[39m     \n \u001b[90m 207 |\u001b[39m     \u001b[90m// Verify we're logged in\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts",
+                            "column": 16,
+                            "line": 204
+                          },
+                          "message": "Error: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://consumer-stg4.xtime.com/\nCall log:\n\u001b[2m  - navigating to \"https://consumer-stg4.xtime.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 202 |\u001b[39m     console\u001b[33m.\u001b[39mlog(\u001b[32m'\\n📋 Executing Task 1: Access dashboard'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 203 |\u001b[39m     \n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 204 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 205 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[33mCONFIG\u001b[39m\u001b[33m.\u001b[39mbaseURL)\u001b[33m;\u001b[39m\n \u001b[90m 206 |\u001b[39m     \n \u001b[90m 207 |\u001b[39m     \u001b[90m// Verify we're logged in\u001b[39m\u001b[0m\n\u001b[2m    at /home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts:204:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n📋 Executing Task 1: Access dashboard\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-09T06:57:52.344Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/aximsoft/Desktop/googleOauthTesting/test-results/auth-task-Automated-Tasks-Task-1-Access-dashboard-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/aximsoft/Desktop/googleOauthTesting/test-results/auth-task-Automated-Tasks-Task-1-Access-dashboard-chromium/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts",
+                        "column": 16,
+                        "line": 204
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "835f0f0f5a5b35de74fd-1e6cc4b78939cbcabefe",
+              "file": "auth-task.spec.ts",
+              "line": 201,
+              "column": 7
+            },
+            {
+              "title": "Task 2: Your authenticated action here",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1229,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n📋 Executing Task 2: Your custom action\n"
+                        },
+                        {
+                          "text": "✅ Task 2 completed\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-09T06:57:55.058Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "835f0f0f5a5b35de74fd-1d995cf28ab5f2c608a2",
+              "file": "auth-task.spec.ts",
+              "line": 217,
+              "column": 7
+            },
+            {
+              "title": "Task 3: Extract data from authenticated page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1220,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n📋 Executing Task 3: Extract data\n"
+                        },
+                        {
+                          "text": "   Page contains: INTERNAL ERROR\n...\n"
+                        },
+                        {
+                          "text": "✅ Task 3 completed\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-09T06:57:56.686Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "835f0f0f5a5b35de74fd-0a8dbc09bf74631c9441",
+              "file": "auth-task.spec.ts",
+              "line": 238,
+              "column": 7
+            },
+            {
+              "title": "Task 4: Complete a workflow",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1171,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "\n📋 Executing Task 4: Complete workflow\n"
+                        },
+                        {
+                          "text": "   Step 1: Navigated to step 1\n"
+                        },
+                        {
+                          "text": "✅ Task 4 completed\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-09T06:57:57.935Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "835f0f0f5a5b35de74fd-ee81b74b8974df717448",
+              "file": "auth-task.spec.ts",
+              "line": 257,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Session Validation",
+          "file": "auth-task.spec.ts",
+          "line": 288,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Verify session is valid",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "/home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts",
+                        "line": 291,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 243,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-06-09T06:57:59.137Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "/home/aximsoft/Desktop/googleOauthTesting/tests/auth-task.spec.ts",
+                            "line": 291,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "835f0f0f5a5b35de74fd-96fab626744d7594b4d8",
+              "file": "auth-task.spec.ts",
+              "line": 289,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-06-09T06:57:26.284Z",
+    "duration": 33280.419,
+    "expected": 3,
+    "skipped": 1,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}
